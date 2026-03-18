@@ -1,0 +1,32 @@
+body {
+    background-color: black;
+    color: whitesmoke;
+}
+
+.tema-1 {
+    color: red;
+}
+
+.tema-2 {
+    color: yellow;
+    border: none;
+}
+
+.tema-3 {
+    color: purple;
+}
+
+p {
+    border: 3px dotted white;
+}
+
+#tema-especial {
+    border: 3px inset red;
+}
+.listas{
+    font-family: monospace;
+    font-size: 1vw;
+}
+.diferente{
+    background-color: rgb(14, 102, 73);
+}
